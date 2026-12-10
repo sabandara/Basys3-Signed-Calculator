@@ -49,6 +49,32 @@ Example:
 
 Working prototype. Improvements and additional testing are ongoing.
 
+## Hardware Controls
+
+The green-marked switches in the image are used to enter the binary values for the two 4-bit signed numbers.
+
+### Input Selection
+- Use the switches to select the binary value of the first number.
+- Press the middle push button to confirm/select the number.
+- Enter the second number using the switches.
+- Press the middle push button again to select the second number.
+
+### Arithmetic Operations
+After entering the two numbers, use the push buttons to select the operation:
+
+| Push Button | Operation |
+|---|---|
+| Left (BTNL) | Addition (+) |
+| Right (BTNR) | Subtraction (-) |
+| Up (BTNU) | Multiplication (×) |
+
+### Output
+The calculation result is displayed on the Basys 3 seven-segment display.
+
+### Example
+`-8 × -8 = 64`
+
+
 ## Author
 
 FPGA and Digital Design Learner
