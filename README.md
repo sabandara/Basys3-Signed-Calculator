@@ -73,6 +73,9 @@ The calculation result is displayed on the Basys 3 seven-segment display.
 
 ### Example
 `-8 × -8 = 64`
+
+
+
 <img width="518" height="422" alt="image" src="https://github.com/user-attachments/assets/c83fc688-35c7-4bbf-a2dd-6b6bc0e9518b" />
 
 
