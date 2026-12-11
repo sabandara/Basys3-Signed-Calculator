@@ -58,6 +58,10 @@ The green-marked switches in the image are used to enter the binary values for t
 ### Input Selection
 
 - Use the switches (yelow boxes) to select the binary numbers.
+- The green LEDs indicate the binary values selected by the input switches.
+- When a switch is turned ON, the corresponding green LED turns ON, representing binary 1.
+- When a switch is turned OFF, the corresponding green LED turns OFF, representing binary 0.
+- The LEDs provide a visual indication of the 4-bit binary numbers entered using the switches.
 - Press the middle push button to confirm/select the number.
 - Left (L) Push Button – Addition (+): Press the left push button to perform addition.
 - Right (R) Push Button – Subtraction (−): Press the right push button to perform subtraction.
