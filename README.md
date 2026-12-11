@@ -54,10 +54,17 @@ Working prototype. Improvements and additional testing are ongoing.
 The green-marked switches in the image are used to enter the binary values for the two 4-bit signed numbers.
 
 ### Input Selection
+
+<img width="749" height="615" alt="image" src="https://github.com/user-attachments/assets/89c59983-bcd5-41dd-a6a6-f469954cf1c5" />
+
 - Use the switches to select the binary value of the first number.
 - Press the middle push button to confirm/select the number.
-- Enter the second number using the switches.
-- Press the middle push button again to select the second number.
+- Left (L) Push Button – Addition (+): Press the left push button to perform addition.
+- Right (R) Push Button – Subtraction (−): Press the right push button to perform subtraction.
+- Up (U) Push Button – Multiplication (×): Press the upper push button to perform multiplication.
+- Once an arithmetic operation push button is pressed, the calculator automatically performs the selected operation.
+- The calculated result is automatically displayed on the seven-segment display.
+- No additional button press is required to display the result.
 
 ### Arithmetic Operations
 After entering the two numbers, use the push buttons to select the operation:
