@@ -53,9 +53,9 @@ Working prototype. Improvements and additional testing are ongoing.
 
 The green-marked switches in the image are used to enter the binary values for the two 4-bit signed numbers.
 
-### Input Selection
-
 <img width="749" height="615" alt="image" src="https://github.com/user-attachments/assets/89c59983-bcd5-41dd-a6a6-f469954cf1c5" />
+
+### Input Selection
 
 - Use the switches to select the binary value of the first number.
 - Press the middle push button to confirm/select the number.
