@@ -57,7 +57,7 @@ The green-marked switches in the image are used to enter the binary values for t
 
 ### Input Selection
 
-- Use the switches to select the binary value of the first number.
+- Use the switches (yelow boxes) to select the binary numbers.
 - Press the middle push button to confirm/select the number.
 - Left (L) Push Button – Addition (+): Press the left push button to perform addition.
 - Right (R) Push Button – Subtraction (−): Press the right push button to perform subtraction.
